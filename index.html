@@ -584,6 +584,39 @@
         }
         .social-links .i { width: 15px; height: 15px; }
 
+        /* ============ 友情链接 ============ */
+        .friend-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+        .friend {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            padding: 13px 15px;
+            border-radius: 16px;
+            text-decoration: none;
+            color: var(--text);
+            background: var(--glass-fill-soft);
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--glass-shadow-soft);
+            transition: transform .25s ease, box-shadow .25s ease, color .25s ease;
+        }
+        .friend:hover { transform: translateY(-3px); color: var(--blue-deep); box-shadow: var(--glass-shadow-hover); }
+        .friend .fi {
+            display: grid;
+            place-items: center;
+            flex: none;
+            width: 34px;
+            height: 34px;
+            border-radius: 11px;
+            font-size: 14px;
+            font-weight: 900;
+            color: #fff;
+            background: linear-gradient(140deg, #4da3ff, #6d5cf5);
+            box-shadow: 0 6px 12px -5px rgba(80, 110, 240, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+        }
+        .friend b { display: block; font-size: 13.5px; font-weight: 800; }
+        .friend small { display: block; font-size: 11.5px; color: var(--muted); }
+        .friend .arrow { margin-left: auto; color: var(--blue); font-weight: 800; }
+
         /* ============ 页脚 ============ */
         footer {
             width: min(1180px, calc(100% - 44px));
@@ -755,6 +788,7 @@
             <span class="brand">TS <em>Soft</em></span>
             <span class="brand-sub">TS软件 · AI 项目企业</span>
             <div class="spacer"></div>
+            <a class="chip" href="#links">友情链接</a>
             <a class="chip" href="#about">关于我们</a>
             <a class="chip" href="#contact">联系我们</a>
         </header>
@@ -818,6 +852,36 @@
                     </div>
                 </div>
             </div>
+
+            <!-- 友情链接 -->
+            <div class="pane block glass reveal" id="links">
+                <div class="pane-title"><svg class="i"><use href="#i-spark"/></svg>友情链接</div>
+                <div class="block-body">
+                    <div class="friend-grid">
+                        <a class="friend" href="https://lugui906.github.io/schoolnews/" target="_blank" rel="noopener">
+                            <span class="fi">闻</span><span><b>博颂学生新闻</b><small>lugui906.github.io/schoolnews</small></span><span class="arrow">→</span>
+                        </a>
+                        <a class="friend" href="https://lugui906.github.io/seewo-assistant/" target="_blank" rel="noopener">
+                            <span class="fi">S</span><span><b>TS SPARK 希沃助手</b><small>lugui906.github.io/seewo-assistant</small></span><span class="arrow">→</span>
+                        </a>
+                        <a class="friend" href="https://lugui906.github.io/aaim-chat/" target="_blank" rel="noopener">
+                            <span class="fi">A</span><span><b>Aaim 网页版</b><small>lugui906.github.io/aaim-chat</small></span><span class="arrow">→</span>
+                        </a>
+                        <a class="friend" href="https://lugui906.github.io/aaimw/" target="_blank" rel="noopener">
+                            <span class="fi">A</span><span><b>Aaim Windows 版</b><small>lugui906.github.io/aaimw</small></span><span class="arrow">→</span>
+                        </a>
+                        <a class="friend" href="https://lugui906.github.io/aaiml/" target="_blank" rel="noopener">
+                            <span class="fi">A</span><span><b>Aaim Linux 版</b><small>lugui906.github.io/aaiml</small></span><span class="arrow">→</span>
+                        </a>
+                        <a class="friend" href="https://lugui906.github.io/aaima/" target="_blank" rel="noopener">
+                            <span class="fi">A</span><span><b>Aaim 手机版</b><small>lugui906.github.io/aaima</small></span><span class="arrow">→</span>
+                        </a>
+                        <a class="friend" href="https://www.bssn.cn/" target="_blank" rel="noopener">
+                            <span class="fi">博</span><span><b>南京博颂学校</b><small>www.bssn.cn</small></span><span class="arrow">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
 
         <!-- 页脚 -->
@@ -835,7 +899,9 @@
                     <h4>快速链接</h4>
                     <ul>
                         <li><a href="#">首页</a></li>
+                        <li><a href="#products">产品与服务</a></li>
                         <li><a href="#about">关于我们</a></li>
+                        <li><a href="#links">友情链接</a></li>
                         <li><a href="#contact">联系我们</a></li>
                     </ul>
                 </div>
@@ -905,6 +971,15 @@
                 url: "https://lugui906.github.io/tsai",
                 tag: "自研 · AI 应用集",
                 buttonText: "浏览 TSAI-AI"
+            },
+            {
+                id: "seewo-assistant",
+                name: "TS SPARK 希沃助手",
+                icon: "spark",
+                description: "面向希沃一体机与智慧黑板的班级日常管理工具：一键下课留证、分贝检测与校准、AI 课堂检测与迟到检测、班级记录仪、托盘 AI 助手、上报班主任，触屏原生界面，按用户安装免管理员权限，数据留在本机。",
+                url: "https://lugui906.github.io/seewo-assistant/",
+                tag: "自研 · 班级管理工具",
+                buttonText: "访问 TS SPARK"
             }
         ];
 
