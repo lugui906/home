@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TS Soft - TS软件</title>
-    <meta name="description" content="TS软件（TS Soft）· AI 项目企业。自研产品：Aaim 本地 AI Agent、TSAI-OS 操作系统、TSAI-AI AI 应用集合、ChinAI3 桌面与安卓 AI 助手、AI 教室管理。">
+    <meta name="description" content="TS软件（TS Soft）· 南京博颂学校 AI编程社的学生项目品牌。自研 Aaim 本地 AI Agent、TSAI-OS 操作系统、TSAI-AI 应用集合、ChinAI3、TS SPARK、schoolnews。">
     <meta name="theme-color" content="#eaf4ff">
     <style>
         :root {
@@ -495,6 +495,63 @@
             .card .tag { background: rgba(255, 255, 255, 0.08); }
         }
         .card .btn { padding: 9px 15px; font-size: 12.5px; }
+        .card .lic-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 12px;
+            padding: 5px 10px;
+            align-self: flex-start;
+            border-radius: 999px;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--text-2);
+            background: rgba(77, 163, 255, 0.10);
+            border: 1px dashed var(--glass-border);
+        }
+
+        /* ============ 社团故事 ============ */
+        .story-body { padding: 22px 24px 24px; }
+        .story-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+        .story-card {
+            padding: 18px;
+            border-radius: 18px;
+            background: var(--glass-fill-soft);
+            border: 1px solid var(--glass-border);
+            box-shadow: var(--glass-shadow-soft);
+        }
+        .story-k {
+            display: inline-block;
+            margin-bottom: 9px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 11.5px;
+            font-weight: 800;
+            letter-spacing: .04em;
+            color: #fff;
+            background: linear-gradient(135deg, #4da3ff, #5d6bf2);
+        }
+        .story-card h4 { margin-bottom: 9px; font-size: 14.5px; font-weight: 800; color: var(--text); }
+        .story-card p { margin: 0 0 8px; font-size: 13px; line-height: 1.8; color: var(--text-2); }
+        .story-card p:last-child { margin-bottom: 0; }
+        .timeline { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .timeline li { display: grid; grid-template-columns: 62px 1fr; gap: 8px; font-size: 12.5px; line-height: 1.65; color: var(--text-2); }
+        .timeline b { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; color: var(--blue-deep); }
+        /* ============ 许可证 ============ */
+        .license-list, .license-links { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+        .license-list li {
+            display: flex; align-items: center; justify-content: space-between; gap: 12px;
+            padding: 9px 13px; border-radius: 12px; font-size: 13px; font-weight: 700; color: var(--text);
+            background: var(--glass-fill-soft); border: 1px solid var(--glass-border);
+        }
+        .license-list span { font-weight: 600; font-size: 12px; color: var(--text-2); text-align: right; }
+        .license-links li {
+            display: flex; align-items: center; justify-content: space-between; gap: 10px;
+            padding: 9px 13px; border-radius: 12px; font-size: 13px;
+            background: var(--glass-fill-soft); border: 1px solid var(--glass-border);
+        }
+        .license-links a { color: var(--blue-deep); text-decoration: none; font-weight: 700; }
+        .license-links em { font-style: normal; font-size: 12px; color: var(--text-2); font-weight: 700; }
 
         /* ============ 关于 / 联系我们 ============ */
         .block-body {
@@ -736,6 +793,7 @@
             .pane-body { padding: 16px 18px 18px; }
             .block-body { padding: 20px 18px; }
             .about-features { grid-template-columns: 1fr; }
+            .story-grid { grid-template-columns: 1fr; }
             .footer-content { grid-template-columns: 1fr; gap: 22px; padding: 24px 20px 18px; }
             .footer-bottom { padding: 12px 20px; }
             #statusbar { font-size: 11.5px; padding: 7px 13px; bottom: 12px; }
@@ -786,8 +844,10 @@
         <!-- 顶部栏 -->
         <header id="topbar" class="glass">
             <span class="brand">TS <em>Soft</em></span>
-            <span class="brand-sub">TS软件 · AI 项目企业</span>
+            <span class="brand-sub">南京博颂学校 · AI编程社</span>
             <div class="spacer"></div>
+            <a class="chip" href="#story">社团故事</a>
+            <a class="chip" href="#license">开源许可</a>
             <a class="chip" href="#links">友情链接</a>
             <a class="chip" href="#about">关于我们</a>
             <a class="chip" href="#contact">联系我们</a>
@@ -795,11 +855,12 @@
 
         <!-- 欢迎区 -->
         <section class="hero">
-            <div class="hero-badge"><svg class="i"><use href="#i-spark"/></svg>AI 项目企业 · 自研产品矩阵</div>
+            <div class="hero-badge"><svg class="i"><use href="#i-spark"/></svg>学生社团 · 自研 AI 项目矩阵</div>
             <h1 class="welcome-title">TS <em>Soft</em></h1>
-            <p class="welcome-sub">TS软件 - AI 项目企业，为您的数字生活保驾护航。我们自主研发 AI 操作系统、AI 助手与教育管理产品，追求卓越，不断突破技术边界。</p>
+            <p class="welcome-sub">TS软件（TS Soft）是南京博颂学校 AI编程社的学生项目品牌。我们用课余时间，把教室和校园里的真实需求做成能用的软件：AI 助手、桌面系统、班级工具与学生新闻站。</p>
             <div class="hero-actions">
                 <a class="btn primary" href="#products">探索产品</a>
+                <a class="btn" href="#story">看社团故事</a>
                 <a class="btn" href="#contact">联系我们</a>
             </div>
         </section>
@@ -813,23 +874,81 @@
                 </div>
             </div>
 
+            <!-- 社团故事 -->
+            <div class="pane block glass reveal" id="story">
+                <div class="pane-title"><svg class="i"><use href="#i-spark"/></svg>社团故事</div>
+                <div class="story-body">
+                    <div class="story-grid">
+                        <div class="story-card">
+                            <span class="story-k">谁在做</span>
+                            <h4>社长带头，一群同学接力</h4>
+                            <p>项目发起与主要开发由 AI编程社社长（七年级 2 班电教委员）负责：写代码、打安装包、写文档、维护开源仓库。社团成员参与试用、提需求、记录问题，也负责 schoolnews 的采编与投稿。班主任和任课老师是最早的真实用户，学校提供一体机、机房和成果展的舞台。</p>
+                        </div>
+                        <div class="story-card">
+                            <span class="story-k">做了多久</span>
+                            <h4>从 2026 年 1 月到现在</h4>
+                            <ol class="timeline">
+                                <li><b>2026.01</b><span>TS Soft 主页上线，开始记录做过的项目</span></li>
+                                <li><b>2026.10</b><span>ChinAI3 Windows / Android 版发布</span></li>
+                                <li><b>2026.11</b><span>Aaim 网页版、Linux 版上线；Aaim 桌面与安卓持续迭代</span></li>
+                                <li><b>2026.12</b><span>Aaim 多端开源：桌面 / 安卓 GPL-3.0，网页版 MIT；成果展网页与海报上线</span></li>
+                            </ol>
+                        </div>
+                        <div class="story-card">
+                            <span class="story-k">怎么协作</span>
+                            <h4>需求 → 原型 → 试用 → 发版</h4>
+                            <p>老师或同学提出一个具体的麻烦 → 社长做出能跑的原型 → 放到教室电脑或手机上试用 → 问题记下来、改完写进 CHANGELOG → 打包发布到 GitHub 与 GitHub Pages → 社团内部演示与成果展复盘。</p>
+                            <p>Aaim 的更新日志已记录了 80 多个版本的迭代；源码公开在 GitHub，每次改动按版本写在更新日志里，方便新成员和家长查阅。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- 关于我们 -->
             <div class="pane block glass reveal" id="about">
                 <div class="pane-title"><svg class="i"><use href="#i-info"/></svg>关于我们</div>
                 <div class="block-body">
                     <div>
-                        <p>TS Soft（TS软件）是一家专注于 AI 项目研发的创新企业，致力于为用户提供高质量的 AI 软件产品和服务。我们的团队由一群充满激情和创造力的专业人士组成，拥有丰富的 AI 项目开发经验。</p>
-                        <p>我们的使命是通过 AI 技术创新，为用户创造更美好的数字生活体验。无论是 AI 操作系统、AI 助手还是 AI 教育应用，我们都追求卓越。</p>
+                        <p>TS Soft（TS软件）不是公司，而是南京博颂学校 AI编程社的学生项目品牌。2026 年 1 月我们上线了第一个公开主页，从此社团成员用课余和社团活动时间，把教室里遇到的一个个麻烦做成真正在用的软件。</p>
+                        <p>我们写代码、打包、写文档、做页面，也去教室里问老师哪里不好用。Aaim 从 1.1 迭代到 1.4，TS SPARK 在班主任的电脑上每天运行，schoolnews 由同学自己采编投稿。</p>
                     </div>
                     <div>
                         <ul class="about-features">
-                            <li><svg class="i"><use href="#i-check"/></svg>专业的开发团队</li>
-                            <li><svg class="i"><use href="#i-check"/></svg>创新的技术理念</li>
-                            <li><svg class="i"><use href="#i-check"/></svg>高质量的产品</li>
-                            <li><svg class="i"><use href="#i-check"/></svg>完善的用户支持</li>
-                            <li><svg class="i"><use href="#i-check"/></svg>持续的技术创新</li>
-                            <li><svg class="i"><use href="#i-check"/></svg>用户至上的服务理念</li>
+                            <li><svg class="i"><use href="#i-check"/></svg>学生主导：编码、打包、发布</li>
+                            <li><svg class="i"><use href="#i-check"/></svg>真实场景：从教室需求出发</li>
+                            <li><svg class="i"><use href="#i-check"/></svg>开放协作：需求 → 试用 → 发版</li>
+                            <li><svg class="i"><use href="#i-check"/></svg>源码可查：更新日志按版本记录</li>
+                            <li><svg class="i"><use href="#i-check"/></svg>跨端交付：桌面 · 手机 · 网页</li>
+                            <li><svg class="i"><use href="#i-check"/></svg>持续迭代：2026 年 1 月至今</li>
                         </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 开源与许可证 -->
+            <div class="pane block glass reveal" id="license">
+                <div class="pane-title"><svg class="i"><use href="#i-check"/></svg>开源与许可证</div>
+                <div class="block-body license-body">
+                    <div>
+                        <p>不同项目的许可证不一样，按项目写清楚：</p>
+                        <ul class="license-list">
+                            <li><b>Aaim 网页版 / Aaim Chat</b><span>MIT</span></li>
+                            <li><b>Aaim 桌面版（Windows / Linux）</b><span>GPL-3.0</span></li>
+                            <li><b>Aaim 安卓版</b><span>GPL-3.0</span></li>
+                            <li><b>TSAI-AI 应用集</b><span>GPL-3.0</span></li>
+                            <li><b>TSAI-OS / TS SPARK / schoolnews</b><span>介绍页公开 · 应用源码未开源</span></li>
+                            <li><b>本站与各产品介绍页</b><span>页面代码 MIT · 文案图片 CC BY-NC-SA 4.0</span></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p>开源仓库：</p>
+                        <ul class="license-links">
+                            <li><a href="https://github.com/lugui906/aaim" target="_blank" rel="noopener">Aaim 网页版</a><em>MIT</em></li>
+                            <li><a href="https://github.com/lugui906/aaim-desktop" target="_blank" rel="noopener">Aaim 桌面版</a><em>GPL-3.0</em></li>
+                            <li><a href="https://github.com/lugui906/aaim-android" target="_blank" rel="noopener">Aaim 安卓版</a><em>GPL-3.0</em></li>
+                            <li><a href="https://github.com/lugui906/TSAI-AI" target="_blank" rel="noopener">TSAI-AI 应用集</a><em>GPL-3.0</em></li>
+                        </ul>
+                        <p>TSAI-OS 系统镜像和 TS SPARK 安装包可以下载使用，但不等于源码开源；各项目具体许可见对应仓库的 LICENSE。</p>
                     </div>
                 </div>
             </div>
@@ -847,8 +966,8 @@
                         </div>
                     </div>
                     <div>
-                        <p>如果您对我们的产品有任何问题或建议，欢迎随时联系我们。我们将竭诚为您服务，听取每一位用户的反馈，不断改进我们的产品和服务。</p>
-                        <p>您也可以通过社交媒体关注我们，了解最新的产品动态和公司新闻。</p>
+                        <p>如果您对我们的产品有任何问题或建议，欢迎随时联系我们。每一条反馈我们都会认真看，也会尽量改到下一个版本里。</p>
+                        <p>您也可以通过社交媒体关注我们，了解最新的项目动态。</p>
                     </div>
                 </div>
             </div>
@@ -889,7 +1008,7 @@
             <div class="footer-content">
                 <div class="footer-column">
                     <h4>TS Soft</h4>
-                    <p>TS软件 - AI 项目企业，为您的数字生活保驾护航。我们专注于 AI 操作系统、AI 助手与 AI 教育产品研发。</p>
+                    <p>TS软件（TS Soft）· 南京博颂学校 AI编程社的学生项目品牌。做 AI 助手、桌面系统、班级工具与学生新闻站。</p>
                 </div>
                 <div class="footer-column">
                     <h4>产品</h4>
@@ -900,6 +1019,8 @@
                     <ul>
                         <li><a href="#">首页</a></li>
                         <li><a href="#products">产品与服务</a></li>
+                        <li><a href="#story">社团故事</a></li>
+                        <li><a href="#license">开源与许可证</a></li>
                         <li><a href="#about">关于我们</a></li>
                         <li><a href="#links">友情链接</a></li>
                         <li><a href="#contact">联系我们</a></li>
@@ -907,7 +1028,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 TS Soft. 保留所有权利。</p>
+                <p>&copy; 2026 TS Soft · 南京博颂学校 AI编程社 · 页面代码 MIT · 内容 CC BY-NC-SA 4.0</p>
             </div>
           <p class="aaim-oss" style="margin:14px auto 0;text-align:center;font-size:13px;line-height:1.6;opacity:.8;color:inherit">开源地址：<a href="https://github.com/lugui906/aaim-desktop" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">github.com/lugui906/aaim-desktop</a> · <a href="https://github.com/lugui906/aaim-android" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">github.com/lugui906/aaim-android</a></p>
 </footer>
@@ -926,6 +1047,7 @@
                 description: "常驻桌面的本地 AI Agent：先走命令行、技能、插件与 MCP，接口够不着才自己看屏幕点。交代一句就能走开，到点自己醒、干完自己收工，缺什么功能自己写插件。Linux / Windows / Android 多端，数据留在本机。",
                 url: "https://lugui906.github.io/aaiml/",
                 tag: "自研 · 桌面 AI Agent",
+                license: "网页版 MIT · 桌面 / 安卓 GPL-3.0",
                 buttonText: "访问 Aaim"
             },
             {
@@ -935,6 +1057,7 @@
                 description: "全 AI 操作系统，融合现代技术与用户友好的界面设计，智能原生、更懂你的系统，满足您的日常计算需求。",
                 url: "https://lugui906.github.io/chin/",
                 tag: "自研 · AI 系统",
+                license: "系统镜像未开源 · TSAI-AI GPL-3.0",
                 buttonText: "访问下载 TSAI-OS"
             },
             {
@@ -944,6 +1067,7 @@
                 description: "AI 课堂管理平台，教师端 + 学生端协同，打通局域网自由连接、远程协助与智能管控，打造更高效的 AI 智慧教室。",
                 url: "https://lugui906.github.io/class",
                 tag: "自研 · AI 教育",
+                license: "应用源码未开源",
                 buttonText: "进入教室管理"
             },
             {
@@ -953,6 +1077,7 @@
                 description: "常驻桌面的 AI 助手：会聊天，更会帮你动手。截图问答、读取界面、桌面控制、AI 记忆、活动记录、AI 日程，一键安装即用。",
                 url: "https://lugui906.github.io/chinai3w",
                 tag: "自研 · 桌面 AI 助手",
+                license: "应用源码未开源",
                 buttonText: "访问 ChinAI3 Windows 版"
             },
             {
@@ -962,6 +1087,7 @@
                 description: "会看屏幕、会点按钮的安卓 AI 助手：视觉 + 控件树双通道，按文字精准点击。微信、购物、文件管理、发小红书……手机里大部分 App 都能替你操作，无需 root。",
                 url: "https://lugui906.github.io/chinai3a",
                 tag: "自研 · 手机 AI 助手",
+                license: "应用源码未开源",
                 buttonText: "访问 ChinAI3 Android 版"
             },
             {
@@ -971,6 +1097,7 @@
                 description: "TSAI-OS 的 AI 应用合集：AI 对话中枢、语音助手、智能体、知识库、会议纪要、屏幕控制、模型管理器、隔空手势……16+ 款应用，一键装进桌面。",
                 url: "https://lugui906.github.io/tsai",
                 tag: "自研 · AI 应用集",
+                license: "GPL-3.0",
                 buttonText: "浏览 TSAI-AI"
             },
             {
@@ -980,6 +1107,7 @@
                 description: "面向希沃一体机与智慧黑板的班级日常管理工具：一键下课留证、分贝检测与校准、AI 课堂检测与迟到检测、班级记录仪、托盘 AI 助手、上报班主任，触屏原生界面，按用户安装免管理员权限，数据留在本机。",
                 url: "https://lugui906.github.io/seewo-assistant/",
                 tag: "自研 · 班级管理工具",
+                license: "应用源码未开源",
                 buttonText: "访问 TS SPARK"
             }
         ];
@@ -1001,6 +1129,7 @@
                     <div class="icon"><svg class="i"><use href="#i-${s.icon}"/></svg></div>
                     <h3>${i + 1}. ${s.name}</h3>
                     <p>${s.description}</p>
+                    <div class="lic-tag">许可证：${s.license}</div>
                     <div class="footer">
                         <span class="tag">${s.tag}</span>
                         <a class="btn primary" href="${s.url}" target="_blank" rel="noopener">${s.buttonText}</a>
