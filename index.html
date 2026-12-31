@@ -191,6 +191,24 @@
             border-radius: 999px;
             transition: box-shadow .3s ease, background .3s ease;
         }
+        .hero-logo {
+            width: 112px;
+            height: 112px;
+            border-radius: 28px;
+            margin: 0 auto 22px;
+            display: block;
+            box-shadow: 0 22px 50px -18px rgba(31, 90, 180, .55), 0 0 0 1px var(--glass-border);
+        }
+        .hero { text-align: center; }
+        .brand-logo {
+            width: 38px;
+            height: 38px;
+            border-radius: 11px;
+            display: block;
+            flex: none;
+            box-shadow: 0 6px 16px -6px rgba(31, 90, 180, .5);
+        }
+        @media (max-width: 720px) { .hero-logo { width: 84px; height: 84px; border-radius: 22px; } .brand-logo { width: 32px; height: 32px; border-radius: 9px; } }
         .brand {
             font-size: 20px;
             font-weight: 900;
@@ -843,7 +861,7 @@
     <div class="app">
         <!-- 顶部栏 -->
         <header id="topbar" class="glass">
-            <span class="brand">TS <em>Soft</em></span>
+            <img class="brand-logo" src="ts-soft.webp" alt="TS Soft 图标"><span class="brand">TS <em>Soft</em></span>
             <span class="brand-sub">南京博颂学校 · AI编程社</span>
             <div class="spacer"></div>
             <a class="chip" href="#story">社团故事</a>
@@ -856,6 +874,7 @@
         <!-- 欢迎区 -->
         <section class="hero">
             <div class="hero-badge"><svg class="i"><use href="#i-spark"/></svg>学生社团 · 自研 AI 项目矩阵</div>
+            <img class="hero-logo" src="ts-soft.webp" alt="TS Soft 图标">
             <h1 class="welcome-title">TS <em>Soft</em></h1>
             <p class="welcome-sub">TS软件（TS Soft）是南京博颂学校 AI编程社的学生项目品牌。我们用课余时间，把教室和校园里的真实需求做成能用的软件：AI 助手、桌面系统、班级工具与学生新闻站。</p>
             <div class="hero-actions">
